@@ -1,0 +1,57 @@
+Privacy Policy for Trybe New Brand Watcher
+Effective Date: December 29, 2026
+
+Last Updated: December 29, 2026
+
+Trybe New Brand Watcher ("the Extension") is an independent third-party browser extension designed to help creators monitor newly added brand campaigns, track 15-day reapply cooldown timers, and draft or autofill outreach pitches on jointrybe.com.
+
+We respect your privacy and are committed to being transparent about how the Extension handles your information.
+
+1. Affiliation Disclaimer
+Trybe New Brand Watcher is not affiliated with, endorsed by, sponsored by, or officially connected with Trybe (jointrybe.com) or any of its subsidiaries or affiliates.
+
+2. Information We Handle & How It Is Used
+The Extension operates primarily inside your local web browser and does not send your brand data, pitch history, or Trybe session credentials to any developer-owned server.
+
+Authentication Information (webRequest): To poll the Trybe brand discovery catalog on your behalf in the background, the Extension reads the Authorization header from your outgoing requests to [https://jointrybe.com/backend/api/](https://jointrybe.com/backend/api/)*. This token is stored strictly inside your browser's local storage (chrome.storage.local) and is only sent directly back to jointrybe.com when checking for new brands.
+
+Website Content: On [https://jointrybe.com/creator/discover](https://jointrybe.com/creator/discover)*, the Extension reads the page structure to detect brand application modals, track when you submit an application (to start your 15-day reapply timer), and autofill or paste your drafted pitch message.
+
+Local Extension Data (storage / unlimitedStorage): Your seen brand IDs, new brand queue, saved favorites, permanent blocklist, 15-day reapply cooldown timers, pitch history logs, alert keyword filters, and dashboard preferences are stored locally in chrome.storage.local. You may export or delete this data at any time.
+
+Subscription & Payment Information (ExtensionPay & Stripe): Paid subscriptions and the 2-day free trial are managed by ExtensionPay (extensionpay.com) and processed securely by Stripe. The Extension itself never collects, sees, or stores your credit card numbers, billing address, or bank details. It only checks your trial start date and active subscription status (paid / trialStartedAt) via ExtPay.js.
+
+3. Data Sharing & Third Parties
+We do not sell, rent, trade, or transfer your personal data or browsing data to third parties, advertisers, or data brokers. Data is only interacted with by:
+
+jointrybe.com (strictly to fetch the brand catalog and submit/autofill pitches initiated by you).
+
+ExtensionPay / Stripe (strictly to manage your 2-day free trial and $35/month subscription). For more details, please review ExtensionPay's Privacy Policy and Stripe's Privacy Policy.
+
+4. Chrome Web Store Limited Use Compliance
+Trybe New Brand Watcher adheres to the Google Chrome Web Store User Data Policy, including the Limited Use requirements:
+
+We do not sell or transfer user data to third parties outside of approved use cases.
+
+We do not use or transfer user data for purposes unrelated to the Extension's single purpose.
+
+We do not use or transfer user data to determine creditworthiness or for lending purposes.
+
+5. Data Retention & Deletion
+All local extension data remains in your browser until you clear it or uninstall the Extension. You can permanently delete all stored data at any time by:
+
+Clearing your browser's extension storage, or
+
+Uninstalling Trybe New Brand Watcher from chrome://extensions.
+
+If you wish to cancel your subscription or request deletion of your billing record, you may do so through your ExtensionPay/Stripe billing portal or by contacting us below.
+
+6. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Last Updated" date.
+
+7. Contact Us
+If you have any questions about this Privacy Policy or the Extension, please contact us at:
+
+Email: airel.hutchenson@gmail.com
+
+Note: If you have a dedicated support email (such as a custom domain address) you prefer to show publicly on the Chrome Web Store instead of kyle6683@gmail.com, just swap it in Section 7 before publishing.
